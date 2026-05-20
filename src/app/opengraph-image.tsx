@@ -18,53 +18,66 @@ export default function Image() {
           flexDirection: "column",
           alignItems: "center",
           justifyContent: "center",
-          background: "linear-gradient(135deg, #faf5ff 0%, #f0e6ff 50%, #e8d5f5 100%)",
+          backgroundColor: "#f8f7f4",
           fontFamily: "system-ui, sans-serif",
+          padding: "60px",
         }}
       >
+        {/* Brand mark + name */}
         <div
           style={{
             display: "flex",
             alignItems: "center",
-            gap: "16px",
-            marginBottom: "24px",
+            gap: "12px",
+            marginBottom: "40px",
           }}
         >
           <div
             style={{
-              width: "64px",
-              height: "64px",
-              borderRadius: "16px",
-              background: "linear-gradient(135deg, #8b5cf6, #a78bfa)",
-              display: "flex",
-              alignItems: "center",
-              justifyContent: "center",
-              color: "white",
-              fontSize: "32px",
-              fontWeight: 700,
+              width: "18px",
+              height: "18px",
+              borderRadius: "50%",
+              backgroundColor: "#6366f1",
             }}
-          >
-            A
-          </div>
+          />
           <div
             style={{
-              fontSize: "56px",
-              fontWeight: 700,
+              fontSize: "28px",
+              fontWeight: 400,
               color: "#1f2937",
-              letterSpacing: "-1px",
+              letterSpacing: "-0.3px",
             }}
           >
-            Aria Health
+            <span style={{ fontWeight: 700 }}>aria</span> health
           </div>
         </div>
+
+        {/* Headline */}
         <div
           style={{
-            fontSize: "28px",
-            color: "#6b7280",
-            fontWeight: 400,
+            fontSize: "72px",
+            fontWeight: 700,
+            color: "#111827",
+            letterSpacing: "-2px",
+            lineHeight: 1.15,
+            textAlign: "center",
+            maxWidth: "900px",
           }}
         >
-          Your guide through menopause
+          Your AI guide through menopause.
+        </div>
+
+        {/* URL */}
+        <div
+          style={{
+            fontSize: "22px",
+            color: "#6366f1",
+            marginTop: "40px",
+            fontWeight: 400,
+            letterSpacing: "0.2px",
+          }}
+        >
+          ariahealth.vercel.app
         </div>
       </div>
     )

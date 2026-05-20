@@ -12,6 +12,12 @@ export const metadata: Metadata = {
   title: "Aria Health — Your guide through menopause",
   description:
     "AI-powered health guidance for life's most challenging moments",
+  openGraph: {
+    title: "Aria Health — Your AI guide through menopause",
+    description:
+      "AI-powered health guidance for life's most challenging moments",
+    type: "website",
+  },
 };
 
 export default function RootLayout({
