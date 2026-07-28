@@ -10,7 +10,7 @@ A conversational AI constrained to evidence-based health content with real clini
 
 ## Stack
 
-- Next.js 15 (App Router), TypeScript, Tailwind CSS
+- Next.js 16 (App Router), TypeScript, Tailwind CSS
 - Claude API with structured system prompt encoding clinical guardrails
 - Deployed on Vercel
 
