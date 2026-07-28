@@ -24,18 +24,11 @@ export default function ChatPage() {
 
 function ChatContent() {
   const { messages, sendMessage, status } = useChat();
-  const [input, setInput] = useState("");
-  const scrollRef = useRef<HTMLDivElement>(null);
   const searchParams = useSearchParams();
-  const isLoading = status === "submitted" || status === "streaming";
-
   // Pre-fill input from query param (e.g. from symptom tracking)
-  useEffect(() => {
-    const prompt = searchParams.get("prompt");
-    if (prompt) {
-      setInput(prompt);
-    }
-  }, [searchParams]);
+  const [input, setInput] = useState(() => searchParams.get("prompt") ?? "");
+  const scrollRef = useRef<HTMLDivElement>(null);
+  const isLoading = status === "submitted" || status === "streaming";
 
   useEffect(() => {
     if (scrollRef.current) {
@@ -152,6 +145,10 @@ function ChatContent() {
             Send
           </button>
         </form>
+        <p className="mx-auto mt-2.5 max-w-3xl text-center text-xs text-gray-400">
+          Aria offers general information, not medical advice. For health
+          decisions, talk to your doctor.
+        </p>
       </div>
     </div>
   );

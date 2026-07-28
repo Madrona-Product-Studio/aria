@@ -10,14 +10,22 @@ import { SYSTEM_PROMPT } from "@/lib/system-prompt";
 export const maxDuration = 30;
 
 export async function POST(req: Request) {
-  const { messages } = (await req.json()) as { messages: UIMessage[] };
-  const modelMessages = await convertToModelMessages(messages);
+  try {
+    const { messages } = (await req.json()) as { messages: UIMessage[] };
+    const modelMessages = await convertToModelMessages(messages);
 
-  return createUIMessageStreamResponse({
-    stream: streamText({
-      model: anthropic("claude-sonnet-4-20250514"),
-      system: SYSTEM_PROMPT,
-      messages: modelMessages,
-    }).toUIMessageStream(),
-  });
+    return createUIMessageStreamResponse({
+      stream: streamText({
+        model: anthropic("claude-sonnet-4-6"),
+        system: SYSTEM_PROMPT,
+        messages: modelMessages,
+      }).toUIMessageStream(),
+    });
+  } catch (error) {
+    console.error("Chat API error:", error);
+    return new Response(
+      JSON.stringify({ error: "Something went wrong. Please try again." }),
+      { status: 500, headers: { "Content-Type": "application/json" } }
+    );
+  }
 }

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Geist } from "next/font/google";
 import "./globals.css";
 import { Nav } from "@/components/nav";
+import { Footer } from "@/components/footer";
 
 const geist = Geist({
   variable: "--font-geist",
@@ -9,6 +10,7 @@ const geist = Geist({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://aria-health-mp.vercel.app"),
   title: "Aria Health — Your guide through menopause",
   description:
     "AI-powered health guidance for life's most challenging moments",
@@ -30,6 +32,7 @@ export default function RootLayout({
       <body className="min-h-full flex flex-col font-[family-name:var(--font-geist)]">
         <Nav />
         <main className="flex-1 flex flex-col">{children}</main>
+        <Footer />
       </body>
     </html>
   );

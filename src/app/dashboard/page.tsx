@@ -1,13 +1,7 @@
 "use client";
 
 import Link from "next/link";
-
-const journeyStages = [
-  { label: "Early Exploration", description: "Noticing changes, learning what to expect", color: "#6366F1" },
-  { label: "Active Symptoms", description: "Managing hot flashes, sleep, mood changes", color: "#EC4899" },
-  { label: "Seeking Treatment", description: "Exploring HRT and other options", color: "#059669" },
-  { label: "Ongoing Management", description: "Adjusting and optimizing your approach", color: "#D97706" },
-];
+import { journeyStages } from "@/lib/journey-data";
 
 const symptomPrompts = [
   { label: "Hot flashes", prompt: "I'm having hot flashes today. They've been" },
@@ -80,15 +74,15 @@ export default function DashboardPage() {
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
           {journeyStages.map((stage) => (
             <Link
-              key={stage.label}
+              key={stage.id}
               href="/journey"
               className="rounded-xl border border-gray-200 p-4 hover:border-indigo-300 hover:bg-indigo-50/50 transition block"
             >
               <div className="flex items-center gap-2.5">
                 <span className="h-2.5 w-2.5 rounded-full shrink-0" style={{ backgroundColor: stage.color }} />
-                <p className="font-medium text-gray-900 text-sm">{stage.label}</p>
+                <p className="font-medium text-gray-900 text-sm">{stage.name}</p>
               </div>
-              <p className="text-xs text-gray-500 mt-1 ml-5">{stage.description}</p>
+              <p className="text-xs text-gray-500 mt-1 ml-5">{stage.subtitle}</p>
             </Link>
           ))}
         </div>

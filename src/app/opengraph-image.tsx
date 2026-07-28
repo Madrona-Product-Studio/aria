@@ -42,13 +42,15 @@ export default function Image() {
           />
           <div
             style={{
+              display: "flex",
               fontSize: "28px",
               fontWeight: 400,
               color: "#1f2937",
               letterSpacing: "-0.3px",
             }}
           >
-            <span style={{ fontWeight: 700 }}>aria</span> health
+            <span style={{ fontWeight: 700 }}>aria</span>
+            <span>&nbsp;health</span>
           </div>
         </div>
 
@@ -77,7 +79,7 @@ export default function Image() {
             letterSpacing: "0.2px",
           }}
         >
-          ariahealth.vercel.app
+          aria-health-mp.vercel.app
         </div>
       </div>
     )
