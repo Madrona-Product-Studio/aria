@@ -31,12 +31,12 @@ export const journeyStages: JourneyStage[] = [
         id: "ee-1",
         title: "Is this menopause?",
         frontText:
-          "Many women start noticing changes years before their periods actually stop. Perimenopause can begin in your early 40s — or even late 30s.",
+          "Many women start noticing changes years before their periods actually stop. Perimenopause can begin in your early 40s, or even late 30s.",
         backTitle: "Common early signs",
         backPoints: [
-          "Cycle changes — shorter, longer, heavier, or lighter periods",
+          "Cycle changes: shorter, longer, heavier, or lighter periods",
           "Sleep disruption that seems to come out of nowhere",
-          "Mood shifts — irritability, anxiety, or feeling unlike yourself",
+          "Mood shifts: irritability, anxiety, or feeling unlike yourself",
           "Brain fog or trouble concentrating",
           "New or worsening PMS symptoms",
         ],
@@ -47,7 +47,7 @@ export const journeyStages: JourneyStage[] = [
         id: "ee-2",
         title: "You're not imagining it",
         frontText:
-          "Hormonal changes are real and measurable. Estrogen, progesterone, and testosterone all fluctuate during this transition — and those fluctuations affect everything from your brain to your bones.",
+          "Hormonal changes are real and measurable. Estrogen, progesterone, and testosterone all fluctuate during this transition, and those fluctuations affect everything from your brain to your bones.",
         backTitle: "Why it feels so confusing",
         backPoints: [
           "Hormone levels can swing dramatically day to day",
@@ -80,7 +80,7 @@ export const journeyStages: JourneyStage[] = [
     name: "Active Symptoms",
     subtitle: "Managing what you're feeling",
     description:
-      "Symptoms are part of daily life now. This stage is about finding what works for you — from lifestyle changes to medical options.",
+      "Symptoms are part of daily life now. This stage is about finding what works for you, from lifestyle changes to medical options.",
     color: "#EC4899",
     colorLight: "#FDF2F8",
     cards: [
@@ -98,7 +98,7 @@ export const journeyStages: JourneyStage[] = [
           "Non-hormonal options exist if HRT isn't right for you",
         ],
         actionStep:
-          "Track your hot flashes for one week — note time, severity, and what you were doing. Patterns often emerge.",
+          "Track your hot flashes for one week: note time, severity, and what you were doing. Patterns often emerge.",
       },
       {
         id: "as-2",
@@ -120,7 +120,7 @@ export const journeyStages: JourneyStage[] = [
         id: "as-3",
         title: "Mood & mental health",
         frontText:
-          "Anxiety, irritability, and mood swings are among the most distressing menopause symptoms — and among the most undertreated. These are hormonal, not personal failings.",
+          "Anxiety, irritability, and mood swings are among the most distressing menopause symptoms, and among the most undertreated. These are hormonal, not personal failings.",
         backTitle: "Taking care of your mental health",
         backPoints: [
           "Hormonal changes directly affect neurotransmitters like serotonin",
@@ -136,13 +136,13 @@ export const journeyStages: JourneyStage[] = [
         id: "as-4",
         title: "Brain fog & cognition",
         frontText:
-          "Forgetting words, losing your train of thought, struggling to concentrate — menopause-related cognitive changes are real, common, and usually temporary.",
+          "Forgetting words, losing your train of thought, struggling to concentrate: menopause-related cognitive changes are real, common, and usually temporary.",
         backTitle: "Supporting your brain",
         backPoints: [
           "Estrogen plays a key role in memory and cognitive function",
           "Sleep quality directly impacts cognitive performance",
           "Aerobic exercise promotes brain health and neuroplasticity",
-          "Stress management helps — cortisol impairs memory",
+          "Stress management helps: cortisol impairs memory",
           "Most cognitive symptoms improve in postmenopause",
         ],
         actionStep:
@@ -163,14 +163,14 @@ export const journeyStages: JourneyStage[] = [
         id: "st-1",
         title: "Understanding HRT",
         frontText:
-          "Hormone replacement therapy is the most effective treatment for menopause symptoms. The science has evolved significantly — modern HRT is safer and more nuanced than older approaches.",
+          "Hormone replacement therapy is the most effective treatment for menopause symptoms. The science has evolved significantly: modern HRT is safer and more nuanced than older approaches.",
         backTitle: "Key things to know",
         backPoints: [
           "HRT replaces estrogen (and sometimes progesterone) your body no longer makes enough of",
           "It comes in many forms: patches, gels, pills, rings, sprays",
-          "Timing matters — starting within 10 years of menopause onset is generally considered safest",
+          "Timing matters: starting within 10 years of menopause onset is generally considered safest",
           "Benefits often include: symptom relief, bone protection, cardiovascular support",
-          "Risks vary by individual — your doctor can help assess yours",
+          "Risks vary by individual: your doctor can help assess yours",
         ],
         actionStep:
           "Write down your top 3 symptoms. When you talk to your doctor about HRT, focus on what's most affecting your quality of life.",
@@ -179,7 +179,7 @@ export const journeyStages: JourneyStage[] = [
         id: "st-2",
         title: "Non-hormonal options",
         frontText:
-          "If HRT isn't right for you — or you want to complement it — there are evidence-based non-hormonal treatments worth discussing with your doctor.",
+          "If HRT isn't right for you, or you want to complement it, there are evidence-based non-hormonal treatments worth discussing with your doctor.",
         backTitle: "Options to explore",
         backPoints: [
           "SSRIs/SNRIs can help with hot flashes and mood (even without depression)",
@@ -214,7 +214,7 @@ export const journeyStages: JourneyStage[] = [
     name: "Ongoing Management",
     subtitle: "Optimizing for the long term",
     description:
-      "You've found what works — now it's about fine-tuning, staying proactive about your health, and embracing this new chapter.",
+      "You've found what works. Now it's about fine-tuning, staying proactive about your health, and embracing this new chapter.",
     color: "#D97706",
     colorLight: "#FFFBEB",
     cards: [
@@ -227,7 +227,7 @@ export const journeyStages: JourneyStage[] = [
         backPoints: [
           "Bone health: DEXA scans, calcium, vitamin D, weight-bearing exercise",
           "Heart health: cholesterol, blood pressure, and cardiovascular fitness become more important",
-          "Metabolic health: insulin sensitivity changes — diet and exercise matter more than ever",
+          "Metabolic health: insulin sensitivity changes, so diet and exercise matter more than ever",
           "Pelvic floor: strengthening prevents urinary issues",
           "Mental health: ongoing self-care and social connection",
         ],
@@ -241,20 +241,20 @@ export const journeyStages: JourneyStage[] = [
           "What works at the start of your menopause journey may need adjusting over time. Regular check-ins with your provider help optimize your approach.",
         backTitle: "When to reassess",
         backPoints: [
-          "Symptom changes — new symptoms or old ones resolving",
+          "Symptom changes: new symptoms or old ones resolving",
           "Side effects from current treatments",
           "Annual reviews of HRT duration and dosage",
           "Life changes that affect your health priorities",
           "New research or treatment options becoming available",
         ],
         actionStep:
-          "Keep a brief monthly note about how you're feeling. Bring it to your next appointment — it's much more useful than trying to remember.",
+          "Keep a brief monthly note about how you're feeling. Bring it to your next appointment; it's much more useful than trying to remember.",
       },
       {
         id: "om-3",
         title: "Thriving in postmenopause",
         frontText:
-          "Many women report feeling a sense of freedom and clarity after menopause. The transition is hard — but what comes after can be genuinely wonderful.",
+          "Many women report feeling a sense of freedom and clarity after menopause. The transition is hard, but what comes after can be genuinely wonderful.",
         backTitle: "What women say gets better",
         backPoints: [
           "No more periods, PMS, or pregnancy concerns",

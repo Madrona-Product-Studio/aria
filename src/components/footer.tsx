@@ -5,6 +5,7 @@ const links = [
   { href: "/chat", label: "Chat" },
   { href: "/journey", label: "Journey" },
   { href: "/dashboard", label: "Dashboard" },
+  { href: "/about", label: "About" },
 ];
 
 export function Footer() {

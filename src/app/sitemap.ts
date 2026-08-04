@@ -8,5 +8,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${base}/chat`, lastModified: new Date() },
     { url: `${base}/journey`, lastModified: new Date() },
     { url: `${base}/dashboard`, lastModified: new Date() },
+    { url: `${base}/about`, lastModified: new Date() },
   ];
 }

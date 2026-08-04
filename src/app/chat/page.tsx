@@ -68,19 +68,19 @@ function ChatContent() {
                 },
                 {
                   label: "I can\u2019t sleep and it\u2019s getting worse",
-                  prompt: "My sleep has gotten really bad lately — trouble falling asleep, waking up at 3am, night sweats. What can I do?",
+                  prompt: "My sleep has gotten really bad lately: trouble falling asleep, waking up at 3am, night sweats. What can I do?",
                 },
                 {
                   label: "Prepare me for a doctor visit",
-                  prompt: "I have a doctor appointment coming up to talk about menopause. Help me prepare — what should I ask?",
+                  prompt: "I have a doctor appointment coming up to talk about menopause. Help me prepare. What should I ask?",
                 },
                 {
                   label: "My mood swings are overwhelming",
-                  prompt: "I've been having really intense mood swings — irritability, anxiety, sometimes crying for no reason. Is this menopause?",
+                  prompt: "I've been having really intense mood swings: irritability, anxiety, sometimes crying for no reason. Is this menopause?",
                 },
                 {
                   label: "What lifestyle changes actually help?",
-                  prompt: "What lifestyle changes actually make a difference for menopause symptoms? Diet, exercise, supplements — what works?",
+                  prompt: "What lifestyle changes actually make a difference for menopause symptoms? Diet, exercise, supplements: what works?",
                 },
               ].map((starter) => (
                 <button
