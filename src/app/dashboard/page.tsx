@@ -7,7 +7,7 @@ const symptomPrompts = [
   { label: "Hot flashes", prompt: "I'm having hot flashes today. They've been" },
   { label: "Night sweats", prompt: "I had night sweats last night. Here's what happened:" },
   { label: "Sleep issues", prompt: "My sleep has been rough lately. I've been" },
-  { label: "Mood changes", prompt: "I've been experiencing mood changes — specifically" },
+  { label: "Mood changes", prompt: "I've been experiencing mood changes, specifically" },
   { label: "Brain fog", prompt: "I'm dealing with brain fog today. I've been having trouble" },
   { label: "Joint pain", prompt: "I'm noticing joint pain or stiffness, especially in my" },
   { label: "Anxiety", prompt: "I've been feeling anxious lately. It's showing up as" },

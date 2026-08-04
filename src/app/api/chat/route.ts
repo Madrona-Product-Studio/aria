@@ -6,12 +6,51 @@ import {
   type UIMessage,
 } from "ai";
 import { SYSTEM_PROMPT } from "@/lib/system-prompt";
+import { isRateLimited } from "@/lib/rate-limit";
 
 export const maxDuration = 30;
 
+// Caps on what a single request may cost us: conversation length is bounded
+// client-side by normal use, so oversized payloads are abuse, not users.
+const MAX_MESSAGES = 40;
+const MAX_TOTAL_CHARS = 32_000;
+
+function totalChars(messages: UIMessage[]): number {
+  let total = 0;
+  for (const m of messages) {
+    for (const part of m.parts ?? []) {
+      if (part.type === "text") total += part.text.length;
+    }
+  }
+  return total;
+}
+
 export async function POST(req: Request) {
   try {
+    const ip =
+      req.headers.get("x-forwarded-for")?.split(",")[0]?.trim() ?? "unknown";
+    if (isRateLimited(ip)) {
+      return new Response(
+        JSON.stringify({
+          error: "You're sending messages a little fast. Give it a minute and try again.",
+        }),
+        { status: 429, headers: { "Content-Type": "application/json" } }
+      );
+    }
+
     const { messages } = (await req.json()) as { messages: UIMessage[] };
+    if (
+      !Array.isArray(messages) ||
+      messages.length === 0 ||
+      messages.length > MAX_MESSAGES ||
+      totalChars(messages) > MAX_TOTAL_CHARS
+    ) {
+      return new Response(JSON.stringify({ error: "Invalid request." }), {
+        status: 400,
+        headers: { "Content-Type": "application/json" },
+      });
+    }
+
     const modelMessages = await convertToModelMessages(messages);
 
     return createUIMessageStreamResponse({

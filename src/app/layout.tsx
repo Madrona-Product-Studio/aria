@@ -11,14 +11,22 @@ const geist = Geist({
 });
 
 const description =
-  "Aria is an AI companion prototype for navigating menopause — understand what's happening, learn what to expect, and prepare for conversations with your doctor. Educational support, not medical advice.";
+  "Aria is an AI companion prototype for navigating menopause: understand what's happening, learn what to expect, and prepare for conversations with your doctor. Educational support, not medical advice.";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://aria-health-mp.vercel.app"),
-  title: "Aria Health — Your guide through menopause",
+  title: "Aria Health · Your guide through menopause",
   description,
+  icons: {
+    icon: [
+      { url: "/icons/icon-32.png", sizes: "32x32", type: "image/png" },
+      { url: "/favicon.svg", type: "image/svg+xml" },
+      { url: "/icons/icon-192.png", sizes: "192x192", type: "image/png" },
+    ],
+    apple: [{ url: "/icons/icon-180.png", sizes: "180x180", type: "image/png" }],
+  },
   openGraph: {
-    title: "Aria Health — Your AI guide through menopause",
+    title: "Aria Health · Your AI guide through menopause",
     description,
     url: "https://aria-health-mp.vercel.app",
     type: "website",
@@ -26,7 +34,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Aria Health — Your AI guide through menopause",
+    title: "Aria Health · Your AI guide through menopause",
     description,
   },
 };
