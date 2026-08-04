@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Geist } from "next/font/google";
+import { Analytics } from "@vercel/analytics/react";
 import "./globals.css";
 import { Nav } from "@/components/nav";
 import { Footer } from "@/components/footer";
@@ -9,16 +10,24 @@ const geist = Geist({
   subsets: ["latin"],
 });
 
+const description =
+  "Aria is an AI companion prototype for navigating menopause — understand what's happening, learn what to expect, and prepare for conversations with your doctor. Educational support, not medical advice.";
+
 export const metadata: Metadata = {
   metadataBase: new URL("https://aria-health-mp.vercel.app"),
   title: "Aria Health — Your guide through menopause",
-  description:
-    "AI-powered health guidance for life's most challenging moments",
+  description,
   openGraph: {
     title: "Aria Health — Your AI guide through menopause",
-    description:
-      "AI-powered health guidance for life's most challenging moments",
+    description,
+    url: "https://aria-health-mp.vercel.app",
     type: "website",
+    siteName: "Aria Health",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Aria Health — Your AI guide through menopause",
+    description,
   },
 };
 
@@ -33,6 +42,7 @@ export default function RootLayout({
         <Nav />
         <main className="flex-1 flex flex-col">{children}</main>
         <Footer />
+        <Analytics />
       </body>
     </html>
   );
