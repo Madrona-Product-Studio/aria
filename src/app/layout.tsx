@@ -4,6 +4,7 @@ import { Analytics } from "@vercel/analytics/react";
 import "./globals.css";
 import { Nav } from "@/components/nav";
 import { Footer } from "@/components/footer";
+import { ProtoBanner } from "@/components/proto-banner";
 
 const geist = Geist({
   variable: "--font-geist",
@@ -47,6 +48,7 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${geist.variable} h-full antialiased`}>
       <body className="min-h-full flex flex-col font-[family-name:var(--font-geist)]">
+        <ProtoBanner />
         <Nav />
         <main className="flex-1 flex flex-col">{children}</main>
         <Footer />
