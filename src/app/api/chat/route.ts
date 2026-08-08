@@ -7,6 +7,7 @@ import {
 } from "ai";
 import { SYSTEM_PROMPT } from "@/lib/system-prompt";
 import { isRateLimited } from "@/lib/rate-limit";
+import { isSameOrigin } from "@/lib/same-origin";
 
 export const maxDuration = 30;
 
@@ -27,6 +28,16 @@ function totalChars(messages: UIMessage[]): number {
 
 export async function POST(req: Request) {
   try {
+    // Aria is a parked proof of concept. This LLM endpoint costs money on every
+    // call, so only the app's own frontend (same-origin) may reach it; bots and
+    // direct curls hitting the public URL are rejected before any model spend.
+    if (!isSameOrigin(req)) {
+      return new Response(JSON.stringify({ error: "Forbidden." }), {
+        status: 403,
+        headers: { "Content-Type": "application/json" },
+      });
+    }
+
     const ip =
       req.headers.get("x-forwarded-for")?.split(",")[0]?.trim() ?? "unknown";
     if (isRateLimited(ip)) {
